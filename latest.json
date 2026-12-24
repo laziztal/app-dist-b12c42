@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.6.0",
-                    "size":  543744,
-                    "sha256":  "357aa745b828061959e6a69f92ec2ab2ce432f590300771b57c9285f55aa2660",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.6.0-a1.4.0/setup.exe",
-                    "notes":  "Новое: «Меня взломали» с пошаговыми действиями при беде; поиск шпионских программ; кто мог включать камеру и микрофон; резервная копия одной кнопкой на другой диск; слежение за новыми программами и за своим сайтом; простой режим с крупными буквами для родителей.",
-                    "sign":  "XkS+fqiTw4kCZqt1ucoCvuzr/OvVtniHnaZr+AWIIyYeZD1KK0GoGwrx3B1gPnubfD14BHkuTuhyD2iS9yBaDhTjkuAy8XE8peJJFzusI4Td1Yy3rm8zlLfsUmaI9S+9dhvS6Hq1FmMgxtlZ+vD8rJ30EDLs0aWEFWOPBRB2ijbI8J/bd0lPfiT2WGs5ecwuVrjtDFLLRQxCes8lzVChtYihkm+SLJXriVPpBfaDuyrFVJqR0oW9S1lidEdQXm8mJ5y3rqRRBRVChwp9mu+iLCDXGHjE9cNm9EAd0tA65QJ0WjMF/0xuFPg+5ecsF1gsyouJ++QDJvweLzyyINODHf3NTVwXYsfpWA4hPov9K9fbo7lbMIxG8yHbBvC7Uyz/A1yAvpKffCgaiOhu7m1oCHnjGzmm1r04IHBONH5+W2OZNGm7Dt+SkbeHXNnF3LjUuBqo91qcF1+nGwV0sCMfSxJIMvgmUNcilPPH4boN/ZevSNS16PxiARMjsAORcUgF"
+                    "version":  "1.7.0",
+                    "size":  556544,
+                    "sha256":  "01af7e8983ddcdaae2250813f3eb6e9ec087002ed4056032a54f32ee6b842484",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.7.0-a1.5.0/setup.exe",
+                    "notes":  "Проверка стойкости своего пароля: подбор по словарю, оценка времени взлома. Крепки ли пароли сохранённых сетей Wi-Fi. Только для своего.",
+                    "sign":  "w+o+L5njlgRFjDJaQcPLiLjjWeGnkJz/MUnRJ4vbTYt/Ej/DBlMORVwHdMgDH/EGJs48hlwt/WdHGvtWcLD65X7Zz0Tk2U6TkdpnRSMD237CbEnLtdyzoClhYDngIdgf2mvHfk7L5L9/UNdaY+q4R1NtIeo4uoC9pkpRlx3BmkBddElQOAL2I418VCVGMHY2N3Y/DEppSjRugdXCVtyCal/Nj0RKM4QUA5RHu/G7+ShDJGENF5w4oI1xHqI94V9TFeHN4ciaZHHONDi61136MVEuFZ5HjI4RPPZJhuGD6wXgBAemsQOHEMDVovbIwr7lW14G4cL+qg7C5pyMjC0ry0wmH6ITnYjcL5Z5KZXUZgLQV8QPxy9bf+6bXeIASmskz90wkEhg9LINhiZs68U0W4DuohfLrotuNPMd/wh2AcstcvZE6aQn7gEutA/Zdxg+WJYRLmj9JwnPH/Y24E/ArEJIdc4tlc/jf49E1vsXVhyf+k8y5RVtQDuqO7apa8Ut"
                 },
     "android":  {
-                    "code":  6,
-                    "version":  "1.4.0",
-                    "size":  213970,
-                    "sha256":  "bd73caf33c0bea118ec7ca2bb983535cd61b40be9419439ddf9a766b6e4025ee",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.6.0-a1.4.0/app.apk",
-                    "notes":  "Новое: показ содержимого QR-кодов и штрихкодов простыми словами до открытия; «Меня взломали» с пошаговыми действиями; поиск шпионских программ; кто включал камеру и микрофон; слежка за новыми приложениями; наблюдение за своим сайтом; резервная копия на флешку одной кнопкой; простой режим для родителей."
+                    "code":  7,
+                    "version":  "1.5.0",
+                    "size":  218066,
+                    "sha256":  "500c17a4a87655f99c02fc9b67e2773e43149c9e98c4d40ceb0375df04401ac0",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.7.0-a1.5.0/app.apk",
+                    "notes":  "Проверка стойкости своего пароля и своего Wi-Fi подбором по словарю, оценка времени взлома. Только для своего."
                 }
 }
