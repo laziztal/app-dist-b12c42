@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.3.1",
-                    "size":  420864,
-                    "sha256":  "7f3f58053693daae06ead21c3187fdd26bdcce04afecda40386709a328b7f9e3",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.3.1-a1.1.1/setup.exe",
-                    "notes":  "Программа теперь сама узнаёт о новых версиях и обновляется.",
-                    "sign":  "odNq2uZ8MAP8y+6GNP5HSa0wHsrzm/OjUZ/7EBNTTd7AQDFyMbE3ag05HlbFNNBdc7AFGJ4EG93wbuxEEJVrTQMwpG90h5zxgQXVpReZMqd0rk5/2ftOSiDTCkkdX5KjYBTqa1gHEaTbMJsJzui/tuc/xOeLsm8uenYtnSDKhCT6yYexZKla8J6+bh1UK5Dfjwgt6Pzpz+Uj6v4o3jSoqcqdht9zz4UgSp199SIsk56i4ytdmPl6Ot+NOM1BIZjJrHfN9kYxjhylpHWNY1f9aOpuU9YxJYXsuOlNn2ciCKFV32eZHEtxXzXaZlA574+rgXZReNWm6ZNAGqfZgKV9g3loOt8+0WfNt90XQkFGo0i3UMIJbJtVcCDsXRtmKDXbADo6vfKKnUj409NhAtIKQn24OBHTGnCWURpmYhB4lIC4tJIpnM0LVnjWBPb3QccUuUqPtBRaHJ5mM9VsGp9N7aZH32PB5MTIktRqB/cvT/5w4xmwF/jlYMReqlrXik/X"
+                    "version":  "1.4.0",
+                    "size":  453632,
+                    "sha256":  "c2463bb4a98c9603ac5ee67f85cdf8f48a5bf24a04a134d1496c9f529050ce97",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.4.0-a1.2.0/setup.exe",
+                    "notes":  "Новое на странице «Инструменты»: проверка ссылок на обман и проверка расширений браузеров.",
+                    "sign":  "fx5ipCSuYjvSlnBDgw46JQlMsQ/PhyY8hhG1lcehi79lXnFv6BBoUqVa8jHftETXNDrcsSyXrTRxX3es6ZbTj4lK2nePy2n2NQYAJf7JGiESc3Q9VXrAdZBIQ5IGlrnAxoxjFR/swLdJ3JRzETKM9MWEcGqXvz1hN015x7WY7FK4TBzlmOdYFczt4UeNfsfuQbqWfCXL2gwCCh8+KZVWadCSvB1q3rvz5SDt7pzrOVjIk5x35siQyaVcX43US+ZEdjjLzMD0QzoqcFxfoDMDA0ed0eEOns7BpI8UlJ5SOi+zPBNqlCckkiMcbfbMUh9C0eS+OOL6SpCs0CHh/7kq8PuNIbIdqWrqCHhZiWpc3sGI7w1wDJGqBIJA3Rp9tkYchicC+gCujdJstcGNKS6jwtCHJJEFzw86LzXtritMzcb0RY+11pdRgOE3VbpiNakI9jtXi47U+y6JlJbr2lGa+sZ6bOjNTf8jIYJGQqnUxhdHcg/zuMrlXADF58Mh+cid"
                 },
     "android":  {
-                    "code":  3,
-                    "version":  "1.1.1",
-                    "size":  90950,
-                    "sha256":  "c76d1a493520bccb98808745912b92160a612e8fec395c08523fe861b23ca193",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.3.1-a1.1.1/app.apk",
-                    "notes":  "Первый выпуск: проверка телефона, приложений, сети и сайтов. Приложение само узнаёт о новых версиях."
+                    "code":  4,
+                    "version":  "1.2.0",
+                    "size":  172940,
+                    "sha256":  "06621fa38211d6f1cc344408c63b1b7df1e8c5fe5890509f8a6c30fd55077991",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.4.0-a1.2.0/app.apk",
+                    "notes":  "Новое: проверка ссылок и QR-кодов на обман. Ссылку можно прислать из любой программы через «Поделиться»."
                 }
 }
