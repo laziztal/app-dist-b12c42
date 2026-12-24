@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.5.1",
-                    "size":  494080,
-                    "sha256":  "f59a0a05767b757ac9d32e598a431811238b0152e23b0474631a4f4e31f19520",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.1-a1.3.0/setup.exe",
-                    "notes":  "Исправлено обновление: программа снова закрывается и открывается сама. Новое: проверка сообщений на обман, проверка Wi-Fi, поиск забытых паролей и предупреждение о шифровальщике.",
-                    "sign":  "QD0hbhA+kG2dF7nuzsa4dRulEof64yyFD4w8PA1O9tkWXSS3lBUgcJDz3bCj7iixiZAxzKXazk9w4yhtLQ7yEzauZHNMZL3XNcd3J/eV+nfT10rmpYD7ukA0P3JHHsSX/yX98y3Y8uducDYcrsTwjd5c4/GGd6FxAhq/TDxgS8VcEBGfhzZGfdvlwH5XxmZVciYLRhOr11oTBosr0BnlJOg1++90iJwRjDHsWyaN7Kvs+6b1gEiKSybTNvhJW3LGtMhVeqb/pL00puh9+3epQyZZS1f3pAmqd3OTku4pOW3Ty0gkk1PdF1gj3a0o4/z23d4kaAOMZagHY8cJyjKklvk7DV9t/jZh1D6vXu2uu5UFBv/pIfM1u52PG+vkc7cd5ISEcXeTOKrGMf8iEkMELYEzAK0bOsNVmP6u7IOgShzWzO4Okngacf6Tn3KDx0wZZin6hsjifxB6R1Dtfhwrdy5vJwWCpFmJ3VGzem+oBKG8efu4n7oljlZgGHdYqUqa"
+                    "version":  "1.6.0",
+                    "size":  543744,
+                    "sha256":  "357aa745b828061959e6a69f92ec2ab2ce432f590300771b57c9285f55aa2660",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.6.0-a1.4.0/setup.exe",
+                    "notes":  "Новое: «Меня взломали» с пошаговыми действиями при беде; поиск шпионских программ; кто мог включать камеру и микрофон; резервная копия одной кнопкой на другой диск; слежение за новыми программами и за своим сайтом; простой режим с крупными буквами для родителей.",
+                    "sign":  "XkS+fqiTw4kCZqt1ucoCvuzr/OvVtniHnaZr+AWIIyYeZD1KK0GoGwrx3B1gPnubfD14BHkuTuhyD2iS9yBaDhTjkuAy8XE8peJJFzusI4Td1Yy3rm8zlLfsUmaI9S+9dhvS6Hq1FmMgxtlZ+vD8rJ30EDLs0aWEFWOPBRB2ijbI8J/bd0lPfiT2WGs5ecwuVrjtDFLLRQxCes8lzVChtYihkm+SLJXriVPpBfaDuyrFVJqR0oW9S1lidEdQXm8mJ5y3rqRRBRVChwp9mu+iLCDXGHjE9cNm9EAd0tA65QJ0WjMF/0xuFPg+5ecsF1gsyouJ++QDJvweLzyyINODHf3NTVwXYsfpWA4hPov9K9fbo7lbMIxG8yHbBvC7Uyz/A1yAvpKffCgaiOhu7m1oCHnjGzmm1r04IHBONH5+W2OZNGm7Dt+SkbeHXNnF3LjUuBqo91qcF1+nGwV0sCMfSxJIMvgmUNcilPPH4boN/ZevSNS16PxiARMjsAORcUgF"
                 },
     "android":  {
-                    "code":  5,
-                    "version":  "1.3.0",
-                    "size":  177036,
-                    "sha256":  "fb46c3e0604297edf50381629713ca200ff11ddbbc284dfda54e24b388ebb9b9",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.1-a1.3.0/app.apk",
-                    "notes":  "Новое: проверка сообщений на обман через «Поделиться» и проверка Wi-Fi."
+                    "code":  6,
+                    "version":  "1.4.0",
+                    "size":  213970,
+                    "sha256":  "bd73caf33c0bea118ec7ca2bb983535cd61b40be9419439ddf9a766b6e4025ee",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.6.0-a1.4.0/app.apk",
+                    "notes":  "Новое: показ содержимого QR-кодов и штрихкодов простыми словами до открытия; «Меня взломали» с пошаговыми действиями; поиск шпионских программ; кто включал камеру и микрофон; слежка за новыми приложениями; наблюдение за своим сайтом; резервная копия на флешку одной кнопкой; простой режим для родителей."
                 }
 }
