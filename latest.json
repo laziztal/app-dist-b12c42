@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.5.0",
+                    "version":  "1.5.1",
                     "size":  494080,
-                    "sha256":  "ee292fc19ad7526948ff9e9b31ba8f9fcc27ef0a73a5a5c524836dff0b4f96dc",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.0-a1.3.0/setup.exe",
-                    "notes":  "Новое: проверка сообщений на обман, проверка Wi-Fi, поиск забытых паролей в файлах и предупреждение о шифровальщике.",
-                    "sign":  "vZhetcM6YzRYAvb7iUCDajjQ4vq/UzBCm2Ir+UhbiYZu3gEOOHvPNdSGOvlGcxG1sQe/HRIHsGtcSFLQnd3oqje44nXO+0sb80XY3/uU5/HUmLzEHOweLvUbccTSZaTUBFXuUJfNKAFh1lWfWDX3lQeaDdl7sqryn/X8bVX+DlSqQ3xwDhJcRsJBq5Mjv1opDdiZBON9/aDjXI7D4ETQGDkI9aUG90CR6zt1jALzq8+Zv9/Cr7Xc2bq6AHPWpFBFoUQAZKgD7HKXZ2mosNJzqZPNTWbQ+JosAYrREVbJW91fJ79BmrbZQApt6MyWERVUgBhnsfRX67y8x0eaD9sEsj6i4Qf4z3S3nS4kZVWwprq+MCbHeSNhbe5uUE83y8T20V2L+NGni1SsqebTsgle2KazDP24P3Uo6ONgTZOPAQjVyy4Acjd7uej19RsBNxNWryYslYRg3ec30VAQWCx8O/Q8C2ygbq97UE96hj5qkS2BakE6xuEv+Ikt5ek+Z2qe"
+                    "sha256":  "f59a0a05767b757ac9d32e598a431811238b0152e23b0474631a4f4e31f19520",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.1-a1.3.0/setup.exe",
+                    "notes":  "Исправлено обновление: программа снова закрывается и открывается сама. Новое: проверка сообщений на обман, проверка Wi-Fi, поиск забытых паролей и предупреждение о шифровальщике.",
+                    "sign":  "QD0hbhA+kG2dF7nuzsa4dRulEof64yyFD4w8PA1O9tkWXSS3lBUgcJDz3bCj7iixiZAxzKXazk9w4yhtLQ7yEzauZHNMZL3XNcd3J/eV+nfT10rmpYD7ukA0P3JHHsSX/yX98y3Y8uducDYcrsTwjd5c4/GGd6FxAhq/TDxgS8VcEBGfhzZGfdvlwH5XxmZVciYLRhOr11oTBosr0BnlJOg1++90iJwRjDHsWyaN7Kvs+6b1gEiKSybTNvhJW3LGtMhVeqb/pL00puh9+3epQyZZS1f3pAmqd3OTku4pOW3Ty0gkk1PdF1gj3a0o4/z23d4kaAOMZagHY8cJyjKklvk7DV9t/jZh1D6vXu2uu5UFBv/pIfM1u52PG+vkc7cd5ISEcXeTOKrGMf8iEkMELYEzAK0bOsNVmP6u7IOgShzWzO4Okngacf6Tn3KDx0wZZin6hsjifxB6R1Dtfhwrdy5vJwWCpFmJ3VGzem+oBKG8efu4n7oljlZgGHdYqUqa"
                 },
     "android":  {
                     "code":  5,
                     "version":  "1.3.0",
                     "size":  177036,
                     "sha256":  "fb46c3e0604297edf50381629713ca200ff11ddbbc284dfda54e24b388ebb9b9",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.0-a1.3.0/app.apk",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.1-a1.3.0/app.apk",
                     "notes":  "Новое: проверка сообщений на обман через «Поделиться» и проверка Wi-Fi."
                 }
 }
