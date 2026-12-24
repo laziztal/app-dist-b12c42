@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.3.0",
-                    "size":  419840,
-                    "sha256":  "721df7a527eefbeec820d2f6b498006aaf29b9cb72616dec86265be2929f351c",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.3.0-a1.1.0/setup.exe",
+                    "version":  "1.3.1",
+                    "size":  420864,
+                    "sha256":  "7f3f58053693daae06ead21c3187fdd26bdcce04afecda40386709a328b7f9e3",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.3.1-a1.1.1/setup.exe",
                     "notes":  "Программа теперь сама узнаёт о новых версиях и обновляется.",
-                    "sign":  "ZpBVn0D57mSknc8i6Ne6PR2eXQHPiUoRQxgW+3wq44nMHorT5piY3fM/9RZybmPHQgRBDcJJylmT/h6xDP2iZ+LJFINTm7QVm3zc7E2BYKbSS56+34G8qki12vlytNAFiA1QKOAh0uvZuzcZxfxe5ziVICa+0AXAXZaT2Gov2ZTFrBnubK5nW8u1Z5xahWT2kRKYHcBPgWBoD6DXpxAZ1w3VEXBfOwVxV4V6Xqmr+0rOPB4Nl57Lanv9JacbKJBG2kIF4/i9Ad2BKCfAszhqLKK2JRAloXR8RFfK5g+PNAX2qqi9BAcA9d5TLnmLZdK95voB+XwfVvyR4IVHUBs7jpl2w2JqI4B9R+XTFcjsI8e0UxEaR94ehwO7UgcyL0o7rwkWa/Jjp5T54gmSrytnN1MMsKYsBvCqv+gQhuWroUabiHmyY5Uf7HvD1d3cXSTFYlT8Td4No/01J2KcGLQVC0dbKvSYFyqaVSL0aMgqTZMTMU/MtM2EgI6yoo9zyKJh"
+                    "sign":  "odNq2uZ8MAP8y+6GNP5HSa0wHsrzm/OjUZ/7EBNTTd7AQDFyMbE3ag05HlbFNNBdc7AFGJ4EG93wbuxEEJVrTQMwpG90h5zxgQXVpReZMqd0rk5/2ftOSiDTCkkdX5KjYBTqa1gHEaTbMJsJzui/tuc/xOeLsm8uenYtnSDKhCT6yYexZKla8J6+bh1UK5Dfjwgt6Pzpz+Uj6v4o3jSoqcqdht9zz4UgSp199SIsk56i4ytdmPl6Ot+NOM1BIZjJrHfN9kYxjhylpHWNY1f9aOpuU9YxJYXsuOlNn2ciCKFV32eZHEtxXzXaZlA574+rgXZReNWm6ZNAGqfZgKV9g3loOt8+0WfNt90XQkFGo0i3UMIJbJtVcCDsXRtmKDXbADo6vfKKnUj409NhAtIKQn24OBHTGnCWURpmYhB4lIC4tJIpnM0LVnjWBPb3QccUuUqPtBRaHJ5mM9VsGp9N7aZH32PB5MTIktRqB/cvT/5w4xmwF/jlYMReqlrXik/X"
                 },
     "android":  {
-                    "code":  2,
-                    "version":  "1.1.0",
+                    "code":  3,
+                    "version":  "1.1.1",
                     "size":  90950,
-                    "sha256":  "3c0353d490849761a3ed5369faac9fb2b93f7eae4c7c8318515db6bbe24711c5",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.3.0-a1.1.0/app.apk",
+                    "sha256":  "c76d1a493520bccb98808745912b92160a612e8fec395c08523fe861b23ca193",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.3.1-a1.1.1/app.apk",
                     "notes":  "Первый выпуск: проверка телефона, приложений, сети и сайтов. Приложение само узнаёт о новых версиях."
                 }
 }
