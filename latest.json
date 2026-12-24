@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.4.0",
-                    "size":  453632,
-                    "sha256":  "c2463bb4a98c9603ac5ee67f85cdf8f48a5bf24a04a134d1496c9f529050ce97",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.4.0-a1.2.0/setup.exe",
-                    "notes":  "Новое на странице «Инструменты»: проверка ссылок на обман и проверка расширений браузеров.",
-                    "sign":  "fx5ipCSuYjvSlnBDgw46JQlMsQ/PhyY8hhG1lcehi79lXnFv6BBoUqVa8jHftETXNDrcsSyXrTRxX3es6ZbTj4lK2nePy2n2NQYAJf7JGiESc3Q9VXrAdZBIQ5IGlrnAxoxjFR/swLdJ3JRzETKM9MWEcGqXvz1hN015x7WY7FK4TBzlmOdYFczt4UeNfsfuQbqWfCXL2gwCCh8+KZVWadCSvB1q3rvz5SDt7pzrOVjIk5x35siQyaVcX43US+ZEdjjLzMD0QzoqcFxfoDMDA0ed0eEOns7BpI8UlJ5SOi+zPBNqlCckkiMcbfbMUh9C0eS+OOL6SpCs0CHh/7kq8PuNIbIdqWrqCHhZiWpc3sGI7w1wDJGqBIJA3Rp9tkYchicC+gCujdJstcGNKS6jwtCHJJEFzw86LzXtritMzcb0RY+11pdRgOE3VbpiNakI9jtXi47U+y6JlJbr2lGa+sZ6bOjNTf8jIYJGQqnUxhdHcg/zuMrlXADF58Mh+cid"
+                    "version":  "1.5.0",
+                    "size":  494080,
+                    "sha256":  "ee292fc19ad7526948ff9e9b31ba8f9fcc27ef0a73a5a5c524836dff0b4f96dc",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.0-a1.3.0/setup.exe",
+                    "notes":  "Новое: проверка сообщений на обман, проверка Wi-Fi, поиск забытых паролей в файлах и предупреждение о шифровальщике.",
+                    "sign":  "vZhetcM6YzRYAvb7iUCDajjQ4vq/UzBCm2Ir+UhbiYZu3gEOOHvPNdSGOvlGcxG1sQe/HRIHsGtcSFLQnd3oqje44nXO+0sb80XY3/uU5/HUmLzEHOweLvUbccTSZaTUBFXuUJfNKAFh1lWfWDX3lQeaDdl7sqryn/X8bVX+DlSqQ3xwDhJcRsJBq5Mjv1opDdiZBON9/aDjXI7D4ETQGDkI9aUG90CR6zt1jALzq8+Zv9/Cr7Xc2bq6AHPWpFBFoUQAZKgD7HKXZ2mosNJzqZPNTWbQ+JosAYrREVbJW91fJ79BmrbZQApt6MyWERVUgBhnsfRX67y8x0eaD9sEsj6i4Qf4z3S3nS4kZVWwprq+MCbHeSNhbe5uUE83y8T20V2L+NGni1SsqebTsgle2KazDP24P3Uo6ONgTZOPAQjVyy4Acjd7uej19RsBNxNWryYslYRg3ec30VAQWCx8O/Q8C2ygbq97UE96hj5qkS2BakE6xuEv+Ikt5ek+Z2qe"
                 },
     "android":  {
-                    "code":  4,
-                    "version":  "1.2.0",
-                    "size":  172940,
-                    "sha256":  "06621fa38211d6f1cc344408c63b1b7df1e8c5fe5890509f8a6c30fd55077991",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.4.0-a1.2.0/app.apk",
-                    "notes":  "Новое: проверка ссылок и QR-кодов на обман. Ссылку можно прислать из любой программы через «Поделиться»."
+                    "code":  5,
+                    "version":  "1.3.0",
+                    "size":  177036,
+                    "sha256":  "fb46c3e0604297edf50381629713ca200ff11ddbbc284dfda54e24b388ebb9b9",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.5.0-a1.3.0/app.apk",
+                    "notes":  "Новое: проверка сообщений на обман через «Поделиться» и проверка Wi-Fi."
                 }
 }
