@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.8.0",
-                    "size":  570368,
-                    "sha256":  "50ec0f214b7101b8411cbf36e1036430f2515e8d2e50b9367c4f410e8b354ecb",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.8.0-a1.6.0/setup.exe",
-                    "notes":  "Проверка почты по известным утечкам, внешний IP от провайдера и защитная проверка своего Wi-Fi: шифрование, WPS, заводское имя сети.",
-                    "sign":  "O+DiOvlnn4u/ZaagDmq4hJK7wrFsJop55qdNXKeuG/E+08BCUkVwNk2/3Qn+SUpBYvc8rxoQKJ7MMBrffSAwQjVnKHdPiGFQ0jJSp9bJK44MfT1ugEXIJjuvKlhYEgWoGK8Q2rb/GK5viHzfKYNpLZI+HLQN44X0NSIzNOsqSWeAJyA9zRtLd+7FwYh/HkqY4PE93HGnMXAymbqK0n9VL9VHcdgM0GoRmT2q+K6LqqVAkU4mDHNkQFo1KditrMXM2879jx1ZqJmoXNYgjcbJ5LjsCg6YS9MEE5WBfHucgHaNuBee9n0Y1Rknnbgu/S2YT5WF+3hMeuojtr+zRUkGyiH5hgegnKD9ZCYaQCjwtNV4wNAk6dwh/5bT3tT/f0OtFeZEAJ07TrocoHS9dmUWNpn6u/Ym2vBiYzHjfWcmb4qe62v9LV85B0hUwVLnosguk1Zt8hfiyLbO5143OnNdn6P/il6eM33b2zjwA/qcHgrBkw/eIaVcSCokHp2u7icV"
+                    "version":  "1.9.0",
+                    "size":  577536,
+                    "sha256":  "b3fafe1e88c40f18427e090b888f6850f6f536ca0ed65f68c4be8ef28873d875",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.9.0-a1.7.0/setup.exe",
+                    "notes":  "Поиск чужих корневых сертификатов и настройки приватности с кнопкой «Исправить» (рекламный идентификатор, диагностика и др.).",
+                    "sign":  "COo4Q3Mwb/p5YsijEc97pQP5YxA75EqunxquU5vDWxnVPbQEBIMgAleXnLkV0EoQtjXQfFnc4AsMAgtcN3QT2SjjBi4/Fkf2aFcF8Mvq50PDQioY0AUx70mUZwefDAczDeWi88LIAbRlUaf76t7hiybXWNULai2R66evjrBmn5oKTn+qgEGST0CwixXdh3YkVc4BRGWx7NCP0uKZ08WSMLyoDi5qipZKmg+jEocdHMV6dHbYoPZrLaYcUn0PL0YzIUb1KOLUQTHwgSEVjqR9qLdRPyEN81icrN1A2EY5TswwnjwOPzdzKKhXUBqEZ54Fd/p5N8ZviqgkuBx2e8+5al7oz6dKrLyxy3zJutMCoQp04B8PBgitirEGCV2q8ynRF01hnN5zYdW2K8EQdOzeug0S93MNRe0GyxTU4PUhwUZJXxde0R7bZm7fiFEx0+pWUrs4Q5DAxVIY/RA742mbwWhnStmFCQlDe3jU8s9p7tOpmTjb8koHlsN92SNAZvnh"
                 },
     "android":  {
-                    "code":  8,
-                    "version":  "1.6.0",
+                    "code":  9,
+                    "version":  "1.7.0",
                     "size":  222162,
-                    "sha256":  "2e41a079bd4ba52eb9665f5e802c4412b43ba02b83b8eb9cad1abb26afc0b980",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.8.0-a1.6.0/app.apk",
-                    "notes":  "Проверка почты по известным утечкам, внешний IP от провайдера и защитная проверка своего Wi-Fi: шифрование, WPS, заводское имя сети."
+                    "sha256":  "e30fe26cb4baee2ca3022886744854a98afd9ccc3f10e3311feb30b34fa80c6e",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.9.0-a1.7.0/app.apk",
+                    "notes":  "Проверка Google Play Защиты и запрос VirusTotal по отпечатку файла."
                 }
 }
