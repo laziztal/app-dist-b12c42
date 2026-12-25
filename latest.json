@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.7.0",
-                    "size":  556544,
-                    "sha256":  "01af7e8983ddcdaae2250813f3eb6e9ec087002ed4056032a54f32ee6b842484",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.7.0-a1.5.0/setup.exe",
-                    "notes":  "Проверка стойкости своего пароля: подбор по словарю, оценка времени взлома. Крепки ли пароли сохранённых сетей Wi-Fi. Только для своего.",
-                    "sign":  "w+o+L5njlgRFjDJaQcPLiLjjWeGnkJz/MUnRJ4vbTYt/Ej/DBlMORVwHdMgDH/EGJs48hlwt/WdHGvtWcLD65X7Zz0Tk2U6TkdpnRSMD237CbEnLtdyzoClhYDngIdgf2mvHfk7L5L9/UNdaY+q4R1NtIeo4uoC9pkpRlx3BmkBddElQOAL2I418VCVGMHY2N3Y/DEppSjRugdXCVtyCal/Nj0RKM4QUA5RHu/G7+ShDJGENF5w4oI1xHqI94V9TFeHN4ciaZHHONDi61136MVEuFZ5HjI4RPPZJhuGD6wXgBAemsQOHEMDVovbIwr7lW14G4cL+qg7C5pyMjC0ry0wmH6ITnYjcL5Z5KZXUZgLQV8QPxy9bf+6bXeIASmskz90wkEhg9LINhiZs68U0W4DuohfLrotuNPMd/wh2AcstcvZE6aQn7gEutA/Zdxg+WJYRLmj9JwnPH/Y24E/ArEJIdc4tlc/jf49E1vsXVhyf+k8y5RVtQDuqO7apa8Ut"
+                    "version":  "1.8.0",
+                    "size":  570368,
+                    "sha256":  "50ec0f214b7101b8411cbf36e1036430f2515e8d2e50b9367c4f410e8b354ecb",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.8.0-a1.6.0/setup.exe",
+                    "notes":  "Проверка почты по известным утечкам, внешний IP от провайдера и защитная проверка своего Wi-Fi: шифрование, WPS, заводское имя сети.",
+                    "sign":  "O+DiOvlnn4u/ZaagDmq4hJK7wrFsJop55qdNXKeuG/E+08BCUkVwNk2/3Qn+SUpBYvc8rxoQKJ7MMBrffSAwQjVnKHdPiGFQ0jJSp9bJK44MfT1ugEXIJjuvKlhYEgWoGK8Q2rb/GK5viHzfKYNpLZI+HLQN44X0NSIzNOsqSWeAJyA9zRtLd+7FwYh/HkqY4PE93HGnMXAymbqK0n9VL9VHcdgM0GoRmT2q+K6LqqVAkU4mDHNkQFo1KditrMXM2879jx1ZqJmoXNYgjcbJ5LjsCg6YS9MEE5WBfHucgHaNuBee9n0Y1Rknnbgu/S2YT5WF+3hMeuojtr+zRUkGyiH5hgegnKD9ZCYaQCjwtNV4wNAk6dwh/5bT3tT/f0OtFeZEAJ07TrocoHS9dmUWNpn6u/Ym2vBiYzHjfWcmb4qe62v9LV85B0hUwVLnosguk1Zt8hfiyLbO5143OnNdn6P/il6eM33b2zjwA/qcHgrBkw/eIaVcSCokHp2u7icV"
                 },
     "android":  {
-                    "code":  7,
-                    "version":  "1.5.0",
-                    "size":  218066,
-                    "sha256":  "500c17a4a87655f99c02fc9b67e2773e43149c9e98c4d40ceb0375df04401ac0",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.7.0-a1.5.0/app.apk",
-                    "notes":  "Проверка стойкости своего пароля и своего Wi-Fi подбором по словарю, оценка времени взлома. Только для своего."
+                    "code":  8,
+                    "version":  "1.6.0",
+                    "size":  222162,
+                    "sha256":  "2e41a079bd4ba52eb9665f5e802c4412b43ba02b83b8eb9cad1abb26afc0b980",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.8.0-a1.6.0/app.apk",
+                    "notes":  "Проверка почты по известным утечкам, внешний IP от провайдера и защитная проверка своего Wi-Fi: шифрование, WPS, заводское имя сети."
                 }
 }
