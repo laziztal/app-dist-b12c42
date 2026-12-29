@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.9.0",
-                    "size":  577536,
-                    "sha256":  "b3fafe1e88c40f18427e090b888f6850f6f536ca0ed65f68c4be8ef28873d875",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.9.0-a1.7.0/setup.exe",
-                    "notes":  "Поиск чужих корневых сертификатов и настройки приватности с кнопкой «Исправить» (рекламный идентификатор, диагностика и др.).",
-                    "sign":  "COo4Q3Mwb/p5YsijEc97pQP5YxA75EqunxquU5vDWxnVPbQEBIMgAleXnLkV0EoQtjXQfFnc4AsMAgtcN3QT2SjjBi4/Fkf2aFcF8Mvq50PDQioY0AUx70mUZwefDAczDeWi88LIAbRlUaf76t7hiybXWNULai2R66evjrBmn5oKTn+qgEGST0CwixXdh3YkVc4BRGWx7NCP0uKZ08WSMLyoDi5qipZKmg+jEocdHMV6dHbYoPZrLaYcUn0PL0YzIUb1KOLUQTHwgSEVjqR9qLdRPyEN81icrN1A2EY5TswwnjwOPzdzKKhXUBqEZ54Fd/p5N8ZviqgkuBx2e8+5al7oz6dKrLyxy3zJutMCoQp04B8PBgitirEGCV2q8ynRF01hnN5zYdW2K8EQdOzeug0S93MNRe0GyxTU4PUhwUZJXxde0R7bZm7fiFEx0+pWUrs4Q5DAxVIY/RA742mbwWhnStmFCQlDe3jU8s9p7tOpmTjb8koHlsN92SNAZvnh"
+                    "version":  "1.10.0",
+                    "size":  583168,
+                    "sha256":  "012aa7da3f9756273e8a9aa49fc67e1f454a9ef545561d339e86cacfcd4d6c17",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.10.0-a1.8.0/setup.exe",
+                    "notes":  "Новая страница «Кто сейчас в интернете»: какие программы выходят в сеть, с кем соединены (владелец адреса и страна), шифровано ли; программы без подписи подсвечены.",
+                    "sign":  "bYX2A8zIEtoHfd5wXZj6naAeXot4AQqMXD09M8Maeb5/2ia2PRcV8VmhhhiB5jrFt8XISGBtRjf6Uns0quxIBeg/kFMfyOUVcwr3rIPMzRKAoDzCaKo3yYquqlM7Hy7jXofBjhJiuddXsfSxUVaJfCqVrYJ33+v17/eOJcRh4mB2Ch3n080cwJwV1wyMLu2aCVvdhIZAPHp7pAByiBGXqUJ2JkaQLP8/14i7Q42mKclyEf92y4TWZmRJ9gtXfGOOuyRMdyoOKhS0qDIutAV66BsG26NTrYGdwjSyg/ZICXhUgMl5vXV+NkQQIgnfIPnH7pjkA1Hxo+1ALBME+oXwhRuMoxPe9bd0ZdMu3Dks39p6N0I6DBpSmrZQpI+ywj/gflwE0XFVOOvR/lr0W5eyU3rVkMnkfSRJ06MTduVyYO2bpiM3ZkdVdkA4YKv8rfGp1plHs9V75nbWvWe/FokMNKy1RqwX8GUeqqgXzLvaiLPvV4Z/7alCaZqqEyrLKdA1"
                 },
     "android":  {
-                    "code":  9,
-                    "version":  "1.7.0",
-                    "size":  222162,
-                    "sha256":  "e30fe26cb4baee2ca3022886744854a98afd9ccc3f10e3311feb30b34fa80c6e",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.9.0-a1.7.0/app.apk",
-                    "notes":  "Проверка Google Play Защиты и запрос VirusTotal по отпечатку файла."
+                    "code":  10,
+                    "version":  "1.8.0",
+                    "size":  226258,
+                    "sha256":  "17e8949f67f4cfcd85b102e091210c049e223c4d6f103f4a32bd406ea778be71",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.10.0-a1.8.0/app.apk",
+                    "notes":  "Новая карточка «Какие приложения выходят в интернет»: какие приложения выходили в сеть за сутки и сколько передали."
                 }
 }
