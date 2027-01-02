@@ -1,18 +1,18 @@
 {
     "windows":  {
-                    "version":  "1.10.0",
-                    "size":  583168,
-                    "sha256":  "012aa7da3f9756273e8a9aa49fc67e1f454a9ef545561d339e86cacfcd4d6c17",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.10.0-a1.8.0/setup.exe",
-                    "notes":  "Новая страница «Кто сейчас в интернете»: какие программы выходят в сеть, с кем соединены (владелец адреса и страна), шифровано ли; программы без подписи подсвечены.",
-                    "sign":  "bYX2A8zIEtoHfd5wXZj6naAeXot4AQqMXD09M8Maeb5/2ia2PRcV8VmhhhiB5jrFt8XISGBtRjf6Uns0quxIBeg/kFMfyOUVcwr3rIPMzRKAoDzCaKo3yYquqlM7Hy7jXofBjhJiuddXsfSxUVaJfCqVrYJ33+v17/eOJcRh4mB2Ch3n080cwJwV1wyMLu2aCVvdhIZAPHp7pAByiBGXqUJ2JkaQLP8/14i7Q42mKclyEf92y4TWZmRJ9gtXfGOOuyRMdyoOKhS0qDIutAV66BsG26NTrYGdwjSyg/ZICXhUgMl5vXV+NkQQIgnfIPnH7pjkA1Hxo+1ALBME+oXwhRuMoxPe9bd0ZdMu3Dks39p6N0I6DBpSmrZQpI+ywj/gflwE0XFVOOvR/lr0W5eyU3rVkMnkfSRJ06MTduVyYO2bpiM3ZkdVdkA4YKv8rfGp1plHs9V75nbWvWe/FokMNKy1RqwX8GUeqqgXzLvaiLPvV4Z/7alCaZqqEyrLKdA1"
+                    "version":  "1.11.0",
+                    "size":  599040,
+                    "sha256":  "e0b2b0c5bc22ac5df0524e2d2a24c94be9c5103660bfae9d76a788f5ba3d7433",
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.11.0-a1.8.0/setup.exe",
+                    "notes":  "Новый раздел «Сканер nmap»: запускает настоящий nmap по вашей домашней сети и показывает результат простым языком. Сам nmap при первом запуске скачивается с официального сайта.",
+                    "sign":  "0/S4Fomi72UbhyLQ2I/NbrcwPpgwtCUsl3W6Ucd8DUykPVpPgUIHEEYcdTC+rSy0L8/Mspmx0TtH0h6eq0TNHS+Th5nqjen0rh/xS1xC5tFzRhr4eWAs5PVT4svUfkw0bMS/MpaoFkX9WviGEsu99oN1B9hI850NFiUSGZ0ETiu/gRuIy/SmEY7Q92XUlFRjceHNsUyHlAHn13usgOe7bweMzov/qskTX2G76efYFrX+RxHIvbNfAQE2s/JuM1DaLMBQI1SYMdlNC5NraQHQGErRJVRURBWiP12HtH9Bw8tk2CQp33Wbzr+9pnekriIpEzD0UNAHTrBJbkWIJ9UX1KCvDk3Yv0cyte5vB5QeLnkTu3+VreGJIeiPwW+gaGnv6Lk/oc36JPSNlyWpjM8v5DEE3+n+a0mMbaDkS4EJD7dMKrHwF65+ejULo4Z3rfVZKnzcU9wC/7sEqP8yFRXiu8KqQF7nqYLZvV5sBcsQPUY23htle+qDHO5QaRAlt6jw"
                 },
     "android":  {
                     "code":  10,
                     "version":  "1.8.0",
                     "size":  226258,
                     "sha256":  "17e8949f67f4cfcd85b102e091210c049e223c4d6f103f4a32bd406ea778be71",
-                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.10.0-a1.8.0/app.apk",
-                    "notes":  "Новая карточка «Какие приложения выходят в интернет»: какие приложения выходили в сеть за сутки и сколько передали."
+                    "url":  "https://github.com/laziztal/app-dist-b12c42/releases/download/w1.11.0-a1.8.0/app.apk",
+                    "notes":  "Без изменений."
                 }
 }
